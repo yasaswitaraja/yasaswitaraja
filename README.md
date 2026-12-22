@@ -142,16 +142,20 @@ Ramachandra College of Engineering (Autonomous)
 
 ## GitHub Overview
 
-<div align="center">
+## GitHub Analytics
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=yasaswitaraja&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=yasaswitaraja&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github&include_all_commits=true" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasaswitaraja&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=6" width="41%" />
+</p>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasaswitaraja&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=yasaswitaraja&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" width="65%" />
+</p>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=yasaswitaraja&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-
-</div>
-
+<p align="center">
+  <sub>Consistency • Problem Solving • Continuous Learning</sub>
+</p>
 ---
 
 <div align="center">
