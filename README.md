@@ -1,168 +1,172 @@
  <div align="center">
 
-# **YASASWITA RAJA**
+# YASASWITA RAJA
 
 ### AI & DATA SCIENCE UNDERGRADUATE
 
 **Aspiring Data Analyst | Data Engineer | Software Development Engineer | AI/ML Engineer**
 
-*Transforming data into insights and ideas into practical software solutions.*
+*Turning data into insights and ideas into practical software solutions.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/yasaswita-raja/)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github)](https://github.com/yasaswitaraja)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail)](mailto:yasaswita9@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yasaswita-raja/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasaswitaraja)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Yasaswita/)
 
 </div>
 
 ---
 
-## PROFESSIONAL SUMMARY
+## About Me
 
-B.Tech undergraduate in **Artificial Intelligence and Data Science (2023–2027)** with hands-on experience developing software applications, building machine learning solutions, analyzing datasets, and working with relational databases.
+I am an Artificial Intelligence and Data Science undergraduate passionate about building software, exploring data, and developing intelligent applications.
 
-Interested in solving real-world problems through data-driven decision-making, scalable software development, and intelligent applications.
+- Pursuing **B.Tech in Artificial Intelligence & Data Science** (2023–2027).
+- Interested in **Data Analytics, Data Engineering, Software Development, and AI/ML**.
+- Enjoy working with Python, SQL, machine learning, and full-stack technologies.
+- Focused on building practical projects that solve real-world problems.
+- Always learning, experimenting, and improving my technical skills.
 
-- Strong foundation in Python, SQL, programming and problem-solving.
-- Experience with data analysis, machine learning and predictive modeling.
-- Hands-on experience building full-stack applications and REST APIs.
-- Interested in data engineering, business intelligence and AI-driven solutions.
+---
 
-## TECHNICAL SKILLS
+## Technical Skills
 
-**Programming Languages**
+**Programming & Query Languages**
 
-`Python` `Java` `JavaScript` `SQL`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-**Data Analytics & Business Intelligence**
+**Data Analytics & Visualization**
 
-`Pandas` `NumPy` `Power BI` `Matplotlib` `Data Visualization` `Exploratory Data Analysis`
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
-**Data Engineering & Databases**
+**AI, Machine Learning & Data Science**
 
-`MySQL` `PostgreSQL` `MongoDB` `Data Processing` `Database Management`
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG_Applications-6A5ACD?style=flat-square)
 
-**AI & Machine Learning**
+**Web & Backend Development**
 
-`Scikit-learn` `Machine Learning` `Predictive Modeling` `RAG` `LLM Applications`
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-**Software & Backend Development**
+**Databases & Tools**
 
-`React.js` `Node.js` `Express.js` `FastAPI` `Streamlit` `REST APIs`
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-**Developer Tools**
+---
 
-`Git` `GitHub` `VS Code` `Jupyter Notebook` `Vercel` `Render`
+## Featured Projects
 
-## FEATURED PROJECTS
-
-### 1. PayFlow Analytics
+### 01. PayFlow Analytics
 **Smart Payroll & HR Analytics Platform**
 
-A payroll management and analytics application designed to organize employee payroll information and provide useful HR insights.
+A Streamlit-based payroll and HR analytics portfolio project built with Python and MySQL.
 
-- Python-based application development.
-- MySQL database integration.
-- Payroll and HR analytics.
+- Python
+- Streamlit
+- MySQL
 
-**Technologies:** Python · Streamlit · MySQL
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://payflow-analytics.streamlit.app/)
 
-[Live Application](https://payflow-analytics.streamlit.app/)
+### 02. SentinelNet
+**Machine Learning-Based Network Intrusion Detection**
 
-### 2. SentinelNet
-**Machine Learning-Based Network Intrusion Detection System**
-
-Developed a machine learning application to analyze network traffic and identify potentially malicious activities.
+A machine learning project that analyzes network traffic to identify potentially malicious activity.
 
 - Worked with NSL-KDD and CICIDS2017 datasets.
-- Evaluated models including Random Forest, SVM and XGBoost.
-- Processed 135,000+ records with model accuracy of up to 92%.
+- Explored Random Forest, SVM, and XGBoost.
+- Processed 135,000+ records with up to 92% accuracy.
 
-**Technologies:** Python · Pandas · Scikit-learn · Machine Learning · Streamlit
+[![GitHub](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasaswitaraja/SentinelNet)
 
-[GitHub Repository](https://github.com/yasaswitaraja/SentinelNet)
+### 03. Online Retail Market Basket Analysis
+**Discovering Product Associations Through Data Mining**
 
-### 3. Online Retail Market Basket Analysis
-**Data Analytics & Association Rule Mining**
+An interactive application that explores customer purchasing patterns using association rule mining.
 
-Analyzed retail transaction data to discover purchasing patterns and product associations.
-
-- Worked with the UCI Online Retail dataset containing 541,909 records.
+- UCI Online Retail dataset (541,909 records).
 - Implemented Apriori and FP-Growth algorithms.
-- Developed an application to explore market basket insights.
+- React frontend with FastAPI backend.
 
-**Technologies:** Python · Pandas · Apriori · FP-Growth · FastAPI · React
+[![GitHub](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasaswitaraja/online-retail-market-basket-analysis)
 
-[GitHub Repository](https://github.com/yasaswitaraja/online-retail-market-basket-analysis)
+### 04. HouseHunt
+**MERN-Based Property Rental Platform**
 
-### 4. HouseHunt
-**Full-Stack Property Rental Management Platform**
+A property rental application designed to connect property seekers with available listings.
 
-Developed a web application for browsing and managing property listings.
+- MongoDB, Express.js, React, and Node.js.
+- JWT-based authentication.
+- Property listings and admin functionality.
 
-- Implemented authentication using JWT.
-- Developed property listing and management functionality.
-- Built frontend and backend components.
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://house-hunt-three.vercel.app/)
+[![GitHub](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasaswitaraja/HouseHunt)
 
-**Technologies:** React · Node.js · Express.js · MongoDB · JavaScript
-
-[GitHub Repository](https://github.com/yasaswitaraja/HouseHunt) | [Live Application](https://house-hunt-three.vercel.app/)
-
-### 5. SnapText
+### 05. SnapText
 **Image-to-Text OCR Application**
 
-Developed a web application that extracts text from images through an OCR workflow.
+A React-based application that extracts readable text from images using OCR technology.
 
-**Technologies:** React · JavaScript · Vite · OCR
+- React
+- Vite
+- Image-to-text processing
 
-[GitHub Repository](https://github.com/yasaswitaraja/SnapText)
-
----
-
-## EDUCATION
-
-**B.Tech – Artificial Intelligence & Data Science**
-
-Ramachandra College of Engineering (Autonomous)
-
-2023 – 2027
-
-CGPA: 8.9/10
+[![GitHub](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasaswitaraja/SnapText)
 
 ---
 
-## CERTIFICATIONS & EXPERIENCE
+## Experience & Certifications
 
-- Infosys Springboard – AI Internship (August–October 2025)
-- Simplilearn – Full Stack Development
-- IBM SkillsBuild – Web Development
-- Infosys – AI Primer
+**AI Intern — Infosys Springboard**  
+August 2025 – October 2025
+
+**Certifications**
+- Full Stack Development — Simplilearn
+- Web Development — IBM SkillsBuild
+- AI Primer — Infosys
 - AI-Powered Analytics with Power BI
 
 ---
 
-## CURRENT FOCUS
+## Education
 
-- Strengthening Data Structures and Algorithms using Python.
-- Advanced SQL and database concepts.
-- Data analysis, visualization and business intelligence.
-- Data engineering fundamentals and data processing workflows.
-- Backend development and software engineering.
-- Machine learning and generative AI applications.
+**B.Tech — Artificial Intelligence & Data Science**  
+Ramachandra College of Engineering (Autonomous)  
+2023 – 2027 | CGPA: **8.9/10**
+
+---
+
+## GitHub Overview
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=yasaswitaraja&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasaswitaraja&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=yasaswitaraja&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+
+</div>
 
 ---
 
 <div align="center">
 
-### GITHUB STATISTICS
+### Let's Connect and Build Something Meaningful
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=yasaswitaraja&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+*Open to learning opportunities, internships, and entry-level roles in technology.*
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasaswitaraja&layout=compact&hide_border=true&theme=transparent" />
-
----
-
-**OPEN TO INTERNSHIPS · GRADUATE OPPORTUNITIES · COLLABORATIONS**
-
-[LinkedIn](https://www.linkedin.com/in/yasaswita-raja/) · [GitHub](https://github.com/yasaswitaraja) · [Email](mailto:yasaswita9@gmail.com)
+**Thanks for visiting my profile!**
 
 </div>
