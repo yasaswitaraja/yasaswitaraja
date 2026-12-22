@@ -1,31 +1,31 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:1d4ed8,100:0f766e&height=190&section=header&text=Yasaswita%20Raja&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%7C%20Software%20Development&descAlignY=60&descSize=16" width="100%" alt="Yasaswita Raja profile banner" />
+# Yasaswita Raja
 
-### Building useful software with Python, AI and the web.
+**AI & Data Science Undergraduate · Software Developer · Python & Machine Learning**
+
+*I turn ideas into practical applications through code, data, and thoughtful engineering.*
 
 <p>
-  <a href="https://www.linkedin.com/in/yasaswita-raja/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:yasaswita9@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/yasaswitaraja?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
+  <a href="https://www.linkedin.com/in/yasaswita-raja/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:yasaswita9@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-BB4430?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/yasaswitaraja?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-374151?style=flat-square&logo=github&logoColor=white" alt="Projects" /></a>
 </p>
 
 </div>
 
 ---
 
-## About
+## Profile
 
-I'm an **Artificial Intelligence & Data Science undergraduate (2023–2027)** who enjoys building practical applications and exploring how software, data, and AI can solve real problems.
+I'm pursuing a **B.Tech in Artificial Intelligence & Data Science (2023–2027)**. I enjoy developing end-to-end software, working with data, and applying AI/ML techniques to practical problems.
 
-- Developing with **Python, SQL, JavaScript, React, and FastAPI**
-- Exploring **machine learning, data analytics, and generative AI**
-- Building and deploying end-to-end applications
-- Continuously improving through hands-on projects and problem-solving
+- **Development:** Python, SQL, JavaScript, React, FastAPI
+- **AI & Data:** Machine Learning, Pandas, NumPy, Scikit-learn, RAG
+- **Building:** Full-stack applications, REST APIs, data-driven tools
+- **Approach:** Learn continuously, build thoughtfully, test thoroughly, and improve iteratively
 
----
-
-## Tech Stack
+## Technologies
 
 <div align="center">
 
@@ -33,11 +33,11 @@ I'm an **Artificial Intelligence & Data Science undergraduate (2023–2027)** wh
 
 <img src="https://skillicons.dev/icons?i=python,java,js,html,css" alt="Python, Java, JavaScript, HTML and CSS" />
 
-**Frameworks & Development**
+**Frameworks & Platforms**
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,streamlit" alt="React, Node.js, Express, FastAPI and Streamlit" />
 
-**Databases & Tools**
+**Databases & Developer Tools**
 
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,git,github,vscode" alt="MySQL, MongoDB, PostgreSQL, Git, GitHub and VS Code" />
 
@@ -46,13 +46,13 @@ I'm an **Artificial Intelligence & Data Science undergraduate (2023–2027)** wh
 <p align="center">
   <img src="https://img.shields.io/badge/Machine%20Learning-Scikit--learn-F7931E?style=flat-square" alt="Machine Learning" />
   <img src="https://img.shields.io/badge/Data%20Analysis-Pandas%20%7C%20NumPy-150458?style=flat-square" alt="Data Analysis" />
-  <img src="https://img.shields.io/badge/Analytics-Power%20BI-F2C811?style=flat-square" alt="Power BI" />
-  <img src="https://img.shields.io/badge/AI-RAG%20%7C%20LLM%20Applications-5B6EE1?style=flat-square" alt="AI and RAG" />
+  <img src="https://img.shields.io/badge/Business%20Intelligence-Power%20BI-F2C811?style=flat-square" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Generative%20AI-RAG%20%7C%20LLM%20Apps-5865A8?style=flat-square" alt="Generative AI" />
 </p>
 
 ---
 
-## Featured Projects
+## Selected Projects
 
 <table>
 <tr>
@@ -66,14 +66,14 @@ Explore information and generate useful insights through AI-powered workflows.
 
 **Stack:** React · FastAPI · Python · Generative AI
 
-[Repository](https://github.com/yasaswitaraja/InsightLens-2.0) · [Live Demo](https://insight-lens-2-0.vercel.app/)
+[Source code](https://github.com/yasaswitaraja/InsightLens-2.0) · [Live application](https://insight-lens-2-0.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
 
 ### SentinelNet
 
-**Machine Learning-based intrusion detection**
+**Machine learning-based network intrusion detection**
 
 Analyses network traffic data to identify potentially malicious activity.
 
@@ -81,7 +81,7 @@ Analyses network traffic data to identify potentially malicious activity.
 
 **135,000+ records evaluated · Up to 92% model accuracy**
 
-[View Repository](https://github.com/yasaswitaraja/SentinelNet)
+[Source code](https://github.com/yasaswitaraja/SentinelNet)
 
 </td>
 </tr>
@@ -96,7 +96,7 @@ Browse and manage property listings with authentication and role-based functiona
 
 **Stack:** React · Node.js · Express · MongoDB · JWT
 
-[Repository](https://github.com/yasaswitaraja/HouseHunt) · [Live Demo](https://house-hunt-three.vercel.app/)
+[Source code](https://github.com/yasaswitaraja/HouseHunt) · [Live application](https://house-hunt-three.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
@@ -109,7 +109,7 @@ Uses association-rule mining to identify product relationships and purchasing pa
 
 **Stack:** Python · Apriori · FP-Growth · FastAPI · React
 
-[View Repository](https://github.com/yasaswitaraja/online-retail-market-basket-analysis)
+[Source code](https://github.com/yasaswitaraja/online-retail-market-basket-analysis)
 
 </td>
 </tr>
@@ -120,21 +120,21 @@ Uses association-rule mining to identify product relationships and purchasing pa
 
 **Image-to-text OCR application**
 
-Extracts text from images through a simple web-based OCR workflow.
+A web application for extracting text from images through an OCR workflow.
 
 **Stack:** React · JavaScript · Vite · OCR
 
-[View Repository](https://github.com/yasaswitaraja/SnapText)
+[Source code](https://github.com/yasaswitaraja/SnapText)
 
 </td>
 <td width="50%" valign="top">
 
 ### Current Focus
 
-- Stronger problem-solving and DSA fundamentals
-- Reliable backend services and REST APIs
-- Practical machine learning applications
-- Better software design, testing, and deployment
+- Strengthening Python, SQL, and problem-solving
+- Building robust backend services and REST APIs
+- Applying machine learning to practical datasets
+- Improving software design, testing, and deployment
 
 </td>
 </tr>
@@ -142,7 +142,7 @@ Extracts text from images through a simple web-based OCR workflow.
 
 ---
 
-## GitHub Activity
+## GitHub at a Glance
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=yasaswitaraja&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub profile statistics" />
@@ -155,12 +155,8 @@ Extracts text from images through a simple web-based OCR workflow.
 
 <div align="center">
 
-### Let's connect and build something meaningful.
+**Open to learning, collaboration, and opportunities to build impactful software.**
 
-<a href="https://www.linkedin.com/in/yasaswita-raja/">LinkedIn</a> ·
-<a href="mailto:yasaswita9@gmail.com">Email</a> ·
-<a href="https://github.com/yasaswitaraja">GitHub</a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,50:1d4ed8,100:172554&height=100&section=footer" width="100%" alt="" />
+[LinkedIn](https://www.linkedin.com/in/yasaswita-raja/) · [Email](mailto:yasaswita9@gmail.com) · [GitHub](https://github.com/yasaswitaraja)
 
 </div>
