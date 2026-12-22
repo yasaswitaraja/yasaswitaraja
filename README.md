@@ -78,19 +78,9 @@ An AI-powered application designed to analyze information and generate meaningfu
 - Built as a practical AI application.
 
 [![GitHub Repository](https://img.shields.io/badge/GitHub_Repository-View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasaswitaraja/InsightLens)
+[![OPEN INSIGHTLENS](https://img.shields.io/badge/OPEN_INSIGHTLENS-Try_Live_Website-2EA44F?style=for-the-badge&logo=vercel&logoColor=white)](https://insight-lens-iota.vercel.app/)
 
-### 02. PayFlow Analytics
-**Smart Payroll & HR Analytics Platform**
-
-A Streamlit-based payroll and HR analytics portfolio project built with Python and MySQL.
-
-- Python
-- Streamlit
-- MySQL
-
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_Application-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://payflow-analytics.streamlit.app/)
-
-### 03. SentinelNet
+### 02. SentinelNet
 **Machine Learning-Based Network Intrusion Detection**
 
 A machine learning project that analyzes network traffic to identify potentially malicious activity.
@@ -100,17 +90,6 @@ A machine learning project that analyzes network traffic to identify potentially
 - Processed 135,000+ records with up to 92% accuracy.
 
 [![GitHub](https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasaswitaraja/SentinelNet)
-
-### 04. Online Retail Market Basket Analysis
-**Discovering Product Associations Through Data Mining**
-
-An interactive application that explores customer purchasing patterns using association rule mining.
-
-- UCI Online Retail dataset (541,909 records).
-- Apriori and FP-Growth algorithms.
-- React frontend with FastAPI backend.
-
-[![GitHub](https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasaswitaraja/online-retail-market-basket-analysis)
 
 ### 05. HouseHunt
 **MERN-Based Property Rental Platform**
