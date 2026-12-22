@@ -1,162 +1,168 @@
-<div align="center">
+ <div align="center">
 
-<h1 align="center"><strong>YASASWITA RAJA</strong></h1>
+# **YASASWITA RAJA**
 
-**AI & Data Science Undergraduate · Software Developer · Python & Machine Learning**
+### AI & DATA SCIENCE UNDERGRADUATE
 
-*I turn ideas into practical applications through code, data, and thoughtful engineering.*
+**Aspiring Data Analyst | Data Engineer | Software Development Engineer | AI/ML Engineer**
 
-<p>
-  <a href="https://www.linkedin.com/in/yasaswita-raja/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:yasaswita9@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-BB4430?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/yasaswitaraja?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-374151?style=flat-square&logo=github&logoColor=white" alt="Projects" /></a>
-</p>
+*Transforming data into insights and ideas into practical software solutions.*
 
-</div>
-
----
-
-## Profile
-
-I'm pursuing a **B.Tech in Artificial Intelligence & Data Science (2023–2027)**. I enjoy developing end-to-end software, working with data, and applying AI/ML techniques to practical problems.
-
-- **Development:** Python, SQL, JavaScript, React, FastAPI
-- **AI & Data:** Machine Learning, Pandas, NumPy, Scikit-learn, RAG
-- **Building:** Full-stack applications, REST APIs, data-driven tools
-- **Approach:** Learn continuously, build thoughtfully, test thoroughly, and improve iteratively
-
-## Technologies
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css" alt="Python, Java, JavaScript, HTML and CSS" />
-
-**Frameworks & Platforms**
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,streamlit" alt="React, Node.js, Express, FastAPI and Streamlit" />
-
-**Databases & Developer Tools**
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,git,github,vscode" alt="MySQL, MongoDB, PostgreSQL, Git, GitHub and VS Code" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/yasaswita-raja/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github)](https://github.com/yasaswitaraja)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail)](mailto:yasaswita9@gmail.com)
 
 </div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Machine%20Learning-Scikit--learn-F7931E?style=flat-square" alt="Machine Learning" />
-  <img src="https://img.shields.io/badge/Data%20Analysis-Pandas%20%7C%20NumPy-150458?style=flat-square" alt="Data Analysis" />
-  <img src="https://img.shields.io/badge/Business%20Intelligence-Power%20BI-F2C811?style=flat-square" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Generative%20AI-RAG%20%7C%20LLM%20Apps-5865A8?style=flat-square" alt="Generative AI" />
-</p>
+---
+
+## PROFESSIONAL SUMMARY
+
+B.Tech undergraduate in **Artificial Intelligence and Data Science (2023–2027)** with hands-on experience developing software applications, building machine learning solutions, analyzing datasets, and working with relational databases.
+
+Interested in solving real-world problems through data-driven decision-making, scalable software development, and intelligent applications.
+
+- Strong foundation in Python, SQL, programming and problem-solving.
+- Experience with data analysis, machine learning and predictive modeling.
+- Hands-on experience building full-stack applications and REST APIs.
+- Interested in data engineering, business intelligence and AI-driven solutions.
+
+## TECHNICAL SKILLS
+
+**Programming Languages**
+
+`Python` `Java` `JavaScript` `SQL`
+
+**Data Analytics & Business Intelligence**
+
+`Pandas` `NumPy` `Power BI` `Matplotlib` `Data Visualization` `Exploratory Data Analysis`
+
+**Data Engineering & Databases**
+
+`MySQL` `PostgreSQL` `MongoDB` `Data Processing` `Database Management`
+
+**AI & Machine Learning**
+
+`Scikit-learn` `Machine Learning` `Predictive Modeling` `RAG` `LLM Applications`
+
+**Software & Backend Development**
+
+`React.js` `Node.js` `Express.js` `FastAPI` `Streamlit` `REST APIs`
+
+**Developer Tools**
+
+`Git` `GitHub` `VS Code` `Jupyter Notebook` `Vercel` `Render`
+
+## FEATURED PROJECTS
+
+### 1. PayFlow Analytics
+**Smart Payroll & HR Analytics Platform**
+
+A payroll management and analytics application designed to organize employee payroll information and provide useful HR insights.
+
+- Python-based application development.
+- MySQL database integration.
+- Payroll and HR analytics.
+
+**Technologies:** Python · Streamlit · MySQL
+
+[Live Application](https://payflow-analytics.streamlit.app/)
+
+### 2. SentinelNet
+**Machine Learning-Based Network Intrusion Detection System**
+
+Developed a machine learning application to analyze network traffic and identify potentially malicious activities.
+
+- Worked with NSL-KDD and CICIDS2017 datasets.
+- Evaluated models including Random Forest, SVM and XGBoost.
+- Processed 135,000+ records with model accuracy of up to 92%.
+
+**Technologies:** Python · Pandas · Scikit-learn · Machine Learning · Streamlit
+
+[GitHub Repository](https://github.com/yasaswitaraja/SentinelNet)
+
+### 3. Online Retail Market Basket Analysis
+**Data Analytics & Association Rule Mining**
+
+Analyzed retail transaction data to discover purchasing patterns and product associations.
+
+- Worked with the UCI Online Retail dataset containing 541,909 records.
+- Implemented Apriori and FP-Growth algorithms.
+- Developed an application to explore market basket insights.
+
+**Technologies:** Python · Pandas · Apriori · FP-Growth · FastAPI · React
+
+[GitHub Repository](https://github.com/yasaswitaraja/online-retail-market-basket-analysis)
+
+### 4. HouseHunt
+**Full-Stack Property Rental Management Platform**
+
+Developed a web application for browsing and managing property listings.
+
+- Implemented authentication using JWT.
+- Developed property listing and management functionality.
+- Built frontend and backend components.
+
+**Technologies:** React · Node.js · Express.js · MongoDB · JavaScript
+
+[GitHub Repository](https://github.com/yasaswitaraja/HouseHunt) | [Live Application](https://house-hunt-three.vercel.app/)
+
+### 5. SnapText
+**Image-to-Text OCR Application**
+
+Developed a web application that extracts text from images through an OCR workflow.
+
+**Technologies:** React · JavaScript · Vite · OCR
+
+[GitHub Repository](https://github.com/yasaswitaraja/SnapText)
 
 ---
 
-## Selected Projects
+## EDUCATION
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**B.Tech – Artificial Intelligence & Data Science**
 
-### InsightLens 2.0
+Ramachandra College of Engineering (Autonomous)
 
-**AI-powered research and insight platform**
+2023 – 2027
 
-Explore information and generate useful insights through AI-powered workflows.
-
-**Stack:** React · FastAPI · Python · Generative AI
-
-[Source code](https://github.com/yasaswitaraja/InsightLens-2.0) · [Live application](https://insight-lens-2-0.vercel.app/)
-
-</td>
-<td width="50%" valign="top">
-
-### SentinelNet
-
-**Machine learning-based network intrusion detection**
-
-Analyses network traffic data to identify potentially malicious activity.
-
-**Stack:** Python · Pandas · Scikit-learn · Streamlit
-
-**135,000+ records evaluated · Up to 92% model accuracy**
-
-[Source code](https://github.com/yasaswitaraja/SentinelNet)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### HouseHunt
-
-**Full-stack property rental platform**
-
-Browse and manage property listings with authentication and role-based functionality.
-
-**Stack:** React · Node.js · Express · MongoDB · JWT
-
-[Source code](https://github.com/yasaswitaraja/HouseHunt) · [Live application](https://house-hunt-three.vercel.app/)
-
-</td>
-<td width="50%" valign="top">
-
-### Online Retail Market Basket Analysis
-
-**Retail transaction pattern discovery**
-
-Uses association-rule mining to identify product relationships and purchasing patterns.
-
-**Stack:** Python · Apriori · FP-Growth · FastAPI · React
-
-[Source code](https://github.com/yasaswitaraja/online-retail-market-basket-analysis)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### SnapText
-
-**Image-to-text OCR application**
-
-A web application for extracting text from images through an OCR workflow.
-
-**Stack:** React · JavaScript · Vite · OCR
-
-[Source code](https://github.com/yasaswitaraja/SnapText)
-
-</td>
-<td width="50%" valign="top">
-
-### Current Focus
-
-- Strengthening Python, SQL, and problem-solving
-- Building robust backend services and REST APIs
-- Applying machine learning to practical datasets
-- Improving software design, testing, and deployment
-
-</td>
-</tr>
-</table>
+CGPA: 8.9/10
 
 ---
 
-## GitHub at a Glance
+## CERTIFICATIONS & EXPERIENCE
+
+- Infosys Springboard – AI Internship (August–October 2025)
+- Simplilearn – Full Stack Development
+- IBM SkillsBuild – Web Development
+- Infosys – AI Primer
+- AI-Powered Analytics with Power BI
+
+---
+
+## CURRENT FOCUS
+
+- Strengthening Data Structures and Algorithms using Python.
+- Advanced SQL and database concepts.
+- Data analysis, visualization and business intelligence.
+- Data engineering fundamentals and data processing workflows.
+- Backend development and software engineering.
+- Machine learning and generative AI applications.
+
+---
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yasaswitaraja&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub profile statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasaswitaraja&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=yasaswitaraja&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
-</div>
+
+### GITHUB STATISTICS
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=yasaswitaraja&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasaswitaraja&layout=compact&hide_border=true&theme=transparent" />
 
 ---
 
-<div align="center">
+**OPEN TO INTERNSHIPS · GRADUATE OPPORTUNITIES · COLLABORATIONS**
 
-**Open to learning, collaboration, and opportunities to build impactful software.**
-
-[LinkedIn](https://www.linkedin.com/in/yasaswita-raja/) · [Email](mailto:yasaswita9@gmail.com) · [GitHub](https://github.com/yasaswitaraja)
+[LinkedIn](https://www.linkedin.com/in/yasaswita-raja/) · [GitHub](https://github.com/yasaswitaraja) · [Email](mailto:yasaswita9@gmail.com)
 
 </div>
