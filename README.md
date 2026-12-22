@@ -1,6 +1,6 @@
 <div align="center">
 
-# Yasaswita Raja
+<h1 align="center"><strong>YASASWITA RAJA</strong></h1>
 
 **AI & Data Science Undergraduate · Software Developer · Python & Machine Learning**
 
