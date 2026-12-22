@@ -139,17 +139,20 @@ Ramachandra College of Engineering (Autonomous)
 2023 – 2027 | CGPA: **8.9/10**
 
 ---
+## GITHUB PERFORMANCE
 
-## 📊 GitHub Analytics
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=yasaswitaraja&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&rank_icon=percentile&include_all_commits=true" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasaswitaraja&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=6" width="49%" />
+</p>
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=yas](https://github-readme-stats.vercel.app/api?username=yas) aswitaraja&show_icons=true&theme=github_dark&hide_border=true&rank_icon=percentile&include_all_commits=true" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=yasaswitaraja&layout=compact&theme=github_dark&hide_border=true&langs_count=6](https://github-readme-stats.vercel.app/api/top-langs/?username=yasaswitaraja\&layout=compact\&theme=github_dark\&hide_border=true\&langs_count=6)" /> \</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yasaswitaraja&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" width="75%" />
+</p>
 
-\<p align="center">   \<img width="75%" src="[https://github-readme-streak-stats.herokuapp.com/?user=yasaswitaraja&theme=github-dark-blue&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=yasaswitaraja\&theme=github-dark-blue\&hide_border=true)" /> \</p>
-
-\<p align="center">
-&#x20; \<i>Building consistently. Learning continuously. Growing through code.\</i>
-\</p>
-
+<p align="center">
+  <samp>CONSISTENCY · CURIOSITY · CONTINUOUS ENGINEERING</samp>
+</p>
 
 ### Let's Connect and Build Something Meaningful
 
