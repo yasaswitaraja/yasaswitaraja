@@ -68,7 +68,18 @@ I am an Artificial Intelligence and Data Science undergraduate passionate about 
 
 ## Featured Projects
 
-### 01. PayFlow Analytics
+### 01. InsightLens
+**AI-Powered Document & Web Intelligence Platform**
+
+An AI-powered application designed to analyze information and generate meaningful insights.
+
+- AI-powered information analysis.
+- Intelligent content processing.
+- Built as a practical AI application.
+
+[![GitHub Repository](https://img.shields.io/badge/GitHub_Repository-View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasaswitaraja/InsightLens)
+
+### 02. PayFlow Analytics
 **Smart Payroll & HR Analytics Platform**
 
 A Streamlit-based payroll and HR analytics portfolio project built with Python and MySQL.
@@ -77,31 +88,31 @@ A Streamlit-based payroll and HR analytics portfolio project built with Python a
 - Streamlit
 - MySQL
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://payflow-analytics.streamlit.app/)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_Application-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://payflow-analytics.streamlit.app/)
 
-### 02. SentinelNet
+### 03. SentinelNet
 **Machine Learning-Based Network Intrusion Detection**
 
 A machine learning project that analyzes network traffic to identify potentially malicious activity.
 
-- Worked with NSL-KDD and CICIDS2017 datasets.
-- Explored Random Forest, SVM, and XGBoost.
+- NSL-KDD and CICIDS2017 datasets.
+- Random Forest, SVM, and XGBoost.
 - Processed 135,000+ records with up to 92% accuracy.
 
-[![GitHub](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasaswitaraja/SentinelNet)
+[![GitHub](https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasaswitaraja/SentinelNet)
 
-### 03. Online Retail Market Basket Analysis
+### 04. Online Retail Market Basket Analysis
 **Discovering Product Associations Through Data Mining**
 
 An interactive application that explores customer purchasing patterns using association rule mining.
 
 - UCI Online Retail dataset (541,909 records).
-- Implemented Apriori and FP-Growth algorithms.
+- Apriori and FP-Growth algorithms.
 - React frontend with FastAPI backend.
 
-[![GitHub](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasaswitaraja/online-retail-market-basket-analysis)
+[![GitHub](https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasaswitaraja/online-retail-market-basket-analysis)
 
-### 04. HouseHunt
+### 05. HouseHunt
 **MERN-Based Property Rental Platform**
 
 A property rental application designed to connect property seekers with available listings.
@@ -110,22 +121,25 @@ A property rental application designed to connect property seekers with availabl
 - JWT-based authentication.
 - Property listings and admin functionality.
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://house-hunt-three.vercel.app/)
-[![GitHub](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasaswitaraja/HouseHunt)
+[![LIVE_DEMO](https://img.shields.io/badge/LIVE_DEMO-Visit_Website-00C7B7?style=for-the-badge&logo=vercel&logoColor=white)](https://house-hunt-three.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasaswitaraja/HouseHunt)
 
-### 05. SnapText
+### 06. SnapText
 **Image-to-Text OCR Application**
 
 A React-based application that extracts readable text from images using OCR technology.
 
-- React
-- Vite
-- Image-to-text processing
+- React and Vite.
+- Image-to-text processing.
+- Designed for convenient text extraction from images.
 
-[![GitHub](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasaswitaraja/SnapText)
+<div align="center">
 
----
+[![OPEN SNAPTEXT](https://img.shields.io/badge/OPEN_LIVE_WEBSITE-Try_SnapText-2EA44F?style=for-the-badge&logo=vercel&logoColor=white)](https://snap-text-iota.vercel.app/)
 
+[![GitHub](https://img.shields.io/badge/GitHub-View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasaswitaraja/SnapText)
+
+</div>
 ## Experience & Certifications
 
 **AI Intern — Infosys Springboard**  
