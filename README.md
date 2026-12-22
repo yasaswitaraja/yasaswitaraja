@@ -119,6 +119,7 @@ A React-based application that extracts readable text from images using OCR tech
 [![GitHub](https://img.shields.io/badge/GitHub-View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasaswitaraja/SnapText)
 
 </div>
+
 ## Experience & Certifications
 
 **AI Intern — Infosys Springboard**  
@@ -139,20 +140,29 @@ Ramachandra College of Engineering (Autonomous)
 2023 – 2027 | CGPA: **8.9/10**
 
 ---
-## GITHUB PERFORMANCE
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yasaswitaraja&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&rank_icon=percentile&include_all_commits=true" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasaswitaraja&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=6" width="49%" />
-</p>
+## GITHUB ANALYTICS
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yasaswitaraja&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" width="75%" />
-</p>
+<div align="center">
 
-<p align="center">
-  <samp>CONSISTENCY · CURIOSITY · CONTINUOUS ENGINEERING</samp>
-</p>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yasaswitaraja&show_icons=true&hide_border=true&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9&icon_color=79C0FF&ring_color=79C0FF&rank_icon=github&include_all_commits=true" alt="GitHub contribution statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasaswitaraja&layout=compact&hide_border=true&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9&langs_count=6&card_width=400" alt="Most used programming languages" />
+
+<br/><br/>
+
+<img width="72%" src="https://streak-stats.demolab.com?user=yasaswitaraja&hide_border=true&background=0D1117&ring=79C0FF&fire=F0883E&currStreakLabel=79C0FF&sideLabels=8B949E&dates=8B949E&currStreakNum=FFFFFF&sideNums=C9D1D9" alt="GitHub contribution streak" />
+
+<br/><br/>
+
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=yasaswitaraja&bg_color=0D1117&color=C9D1D9&line=79C0FF&point=FFFFFF&area=true&area_color=1F6FEB&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" />
+
+<br/>
+
+<sub>ENGINEERING WITH PURPOSE &nbsp; · &nbsp; LEARNING BY BUILDING &nbsp; · &nbsp; IMPROVING EVERY DAY</sub>
+
+</div>
+
+---
 
 ### Let's Connect and Build Something Meaningful
 
